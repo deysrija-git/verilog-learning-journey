@@ -1,3 +1,4 @@
+//gate level modeling of two bit magnitude commparator
 module two_bit_mag_comp (
   input [1:0]a,b,
   output gt, eq,ls
