@@ -40,7 +40,4 @@ Implemented and simulated a **4:1 Multiplexer** and a **1:4 Demultiplexer** usin
 - Testbench development
 - `for` loops and concatenation
 - Functional simulation
-## Tools Used
-- Verilog HDL
-- AMD Xilinx Vivado
-  
+
